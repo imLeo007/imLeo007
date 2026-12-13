@@ -56,43 +56,6 @@ Since it demands heavy torch dependencies i stripped out all of it and replaced 
 
 ---
 
-### User Profile Cache API - Caching System
-
-A backend API built to understand how caching can make repeated reads faster while keeping data correct.
-
-The main lesson from this project was simple:
-
-It helped me understand cache hits, cache misses, expiration, invalidation, database consistency, and multi-service backend applications.
-
- **Repository**
-https://github.com/imLeo007/profile-cache
-
- **Live API**
-https://user-profile-cache-api.onrender.com/docs
-
----
-
-### Pocket Tutor - Simple Chatbot
-
-A small AI tutoring application where users can sign in, ask questions, and keep their previous conversations.
-
-This is my first rookie project using AI.
-
-The model generates the answer, while the backend handles:
-
-* users
-* authentication
-* conversation history
-* persistence
-* application flow
-
-This became the bridge between my backend development work and the RAG systems I started building afterward.
-
- **Repository**
-https://github.com/imLeo007/pocket-Tutor
-
----
-
 ## 🛠️ Tools I Work With
 
 ### Backend
@@ -146,32 +109,6 @@ Improve the real problem
 ```
 
 This is why I am building RAG systems from scratch before depending heavily on higher-level frameworks.
-
----
-
-## Currently Learning
-
-My current focus is on building autonomous Agentic workflows.
-
-I am working toward:
-
-```text
-Agentic Orchestration
-      ↓
-Tool Calling
-      ↓
-RAG
-      ↓
-Memory
-      ↓
-HITL
-      ↓
-Reliable AI Workflows
-```
-
-The goal is not simply to connect models to APIs.
-
-I want to understand how to build AI systems that are **useful, grounded, measurable, and reliable**.
 
 ---
 
