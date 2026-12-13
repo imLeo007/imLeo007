@@ -44,15 +44,17 @@ The main purpose for this project is that, it can be used as a tool for any AI a
 
 ---
 
-### GroundForge - Production RAG Prototype
+### ChatPilot - Lightweight Chatbot
 
-A heavy weight RAG engine designed to use as a primary source for my retrieval services.
+A Full lightweight AI chatbot that looks and works like chatgpt. Built with Agno and Chainlit.
 
-Because of heavy memory footprint and dependency overhead this is flagged as a prototype, it uses Docling which is a production grade framework for document processing.
+It supports:
 
-Since it demands heavy torch dependencies i stripped out all of it and replaced it with small lightweight alternatives that's where i got docpilot.
+* Multi turn conversations.
+* Side bar history.
+* Can easily extend it's capabilities with Agents.
 
-**Repository**  https://github.com/imLeo007/groundforge
+**Repository**  https://github.com/imLeo007/chatpilot
 
 ---
 
@@ -92,21 +94,13 @@ Since it demands heavy torch dependencies i stripped out all of it and replaced 
 
 I prefer learning systems from the inside out.
 
-```text
-Understand the purpose
-        ↓
-Design the architecture
-        ↓
-Reason through the algorithm
-        ↓
-Build it
-        ↓
-Debug each layer
-        ↓
-Measure what happens
-        ↓
-Improve the real problem
-```
+* Understand the purpose
+* Design the architecture
+* Reason through the algorithm
+* Build it
+* Debug each layer
+* Measure what happens
+* Improve the real problem
 
 This is why I am building RAG systems from scratch before depending heavily on higher-level frameworks.
 
