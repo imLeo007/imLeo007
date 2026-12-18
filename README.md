@@ -1,6 +1,6 @@
 # Hi, I'm Mariya Raju 👋
 
-### Backend Developer | Building Reliable AI-Powered Applications
+### AI Backend Engineer | Building Reliable AI-Powered Applications
 
 I enjoy building backend systems and understanding how different parts of an application work together.
 
@@ -10,51 +10,41 @@ My background in Mathematics shaped the way I approach engineering:
 
 I started with backend APIs, databases, authentication, testing, caching, and deployment.
 
-Now I am applying that foundation to AI systems, especially Retrieval-Augmented Generation (RAG), where I am building the pipeline from scratch and improving it one version at a time.
+Now I apply that foundation to AI systems—building retrieval engines, real-time voice pipelines, and autonomous agents from scratch and improving them one version at a time.
 
 ---
 
 ## What I'm Building
 
-### CodePilot - Autonomous Debugging Agent
+### VoicePilot - AI Customer Support Voice Agent
 
-An autonomous software debugging agent that diagnoses failing test suites, inspects repository codebases, and applies surgical code edits to repair bugs.
+Listens to live speech, detects natural pauses, checks customer accounts and billing details, creates and tracks support tickets, and speaks back in real time.
 
-Execution pauses automatically on destructive edits, allowing developers to review syntax-highlighted diffs and authorize changes through an interactive terminal interface before code is written to disk.
-
-Replaces full-file overwrites with character-exact snippet replacement, immediately re-running tests inside an isolated container sandbox to verify each fix without regressions.
-
-Persists an immutable audit trail directly to PostgreSQL, logging the complete unified diff, file path, timestamp, and technical rationale for every applied modification.
-
-**Repository**: https://github.com/imLeo007/codepilot
+**Repository:** https://github.com/imLeo007/voicepilot
 
 ---
 
-### DocPilot - LightWeight RAG Engine
+### CodePilot - Autonomous Debugging Agent
 
-A fast & lightweight retrieval engine prioritizing speed and memory.
+Inspects codebases, runs test suites inside isolated environments, applies exact snippet fixes, and pauses for approval with a diff preview before writing changes. Every applied edit is re-tested and logged with its reason.
 
-Document processing runs in the background, allowing uploads to return immediately while parsing, chunking, and storage continue independently.
+**Repository:** https://github.com/imLeo007/codepilot
 
-This takes up to 300mb active ram footprint, Performance was evaluated using Deepevals which resulted in 90% accuracy each time.
+---
 
-The main purpose for this project is that, it can be used as a tool for any AI agent.
+### DocPilot - Lightweight RAG Engine
 
-**Repository**  https://github.com/imLeo007/docpilot
+Fast, low-memory document search built to plug into any AI agent as a tool. Uploads return immediately while files process in the background, staying under 300 MB of active memory with around 90% accuracy in retrieval testing.
+
+**Repository:** https://github.com/imLeo007/docpilot
 
 ---
 
 ### ChatPilot - Lightweight Chatbot
 
-A Full lightweight AI chatbot that looks and works like chatgpt. Built with Agno and Chainlit.
+A clean, ChatGPT-style assistant with multi-turn memory, saved sidebar history, and a simple setup for extending with agents.
 
-It supports:
-
-* Multi turn conversations.
-* Side bar history.
-* Can easily extend it's capabilities with Agents.
-
-**Repository**  https://github.com/imLeo007/chatpilot
+**Repository:** https://github.com/imLeo007/chatpilot
 
 ---
 
@@ -66,6 +56,7 @@ It supports:
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
   <img src="https://img.shields.io/badge/Alembic-6BA539?style=for-the-badge" />
 </p>
@@ -80,43 +71,31 @@ It supports:
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 </p>
 
-### AI & Retrieval
+### AI, Agents & Retrieval
 
 <p>
+  <img src="https://img.shields.io/badge/Agno-FF4017?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Chainlit-F80066?style=for-the-badge&logo=chainlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/DeepEval-6366F1?style=for-the-badge" />
 </p>
-
----
-
-## How I Like to Learn
-
-I prefer learning systems from the inside out.
-
-* Understand the purpose
-* Design the architecture
-* Reason through the algorithm
-* Build it
-* Debug each layer
-* Measure what happens
-* Improve the real problem
-
-This is why I am building RAG systems from scratch before depending heavily on higher-level frameworks.
 
 ---
 
 ## Direction
 
-I am growing toward **Backend / AI Engineering**, with a long-term interest in building intelligent products that solve real problems.
+I focus on **AI Backend Engineering**, building reliable, lightweight systems and autonomous agents that solve real problems.
 
-My main focus is becoming stronger at:
+My main focus areas:
 
-* backend system design
-* retrieval systems
-* debugging and performance
-* AI application architecture
-* building AI Agents
+- backend system design and performance
+- autonomous AI agents and tool execution
+- retrieval and real-time voice pipelines
+- debugging and production evaluation
 
 ---
 
@@ -135,4 +114,3 @@ My main focus is becoming stronger at:
 ---
 
 ### Building one layer at a time. Understanding every layer underneath.
-
