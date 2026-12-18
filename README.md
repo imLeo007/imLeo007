@@ -34,7 +34,7 @@ Inspects codebases, runs test suites inside isolated environments, applies exact
 
 ### DocPilot - Lightweight RAG Engine
 
-Fast, low-memory document search built to plug into any AI agent as a tool. Uploads return immediately while files process in the background, staying under 300 MB of active memory with around 90% accuracy in retrieval testing.
+Fast, low-memory document search built to plug into any AI agent as a tool. Uploads return immediately while files process in the background, staying under 300 MB of active memory with around 98% recall and 95% precision in retrieval testing.
 
 **Repository:** https://github.com/imLeo007/docpilot
 
@@ -99,7 +99,7 @@ My main focus areas:
 
 ---
 
-## Connect With Me
+## Contact With Me
 
 <p>
   <a href="https://www.linkedin.com/in/mariya-raju-akumarthi-687354417">
@@ -110,6 +110,10 @@ My main focus areas:
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
+### Resume
+
+👉 <a href="https://drive.google.com/file/d/117_babOBK8E0kiihEQNT5pLMBVb9_D82/view?usp=drive_link">Click Here</a>
 
 ---
 
